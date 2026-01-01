@@ -1,0 +1,4 @@
+# CMake generation dependency list for this directory.
+D:/Program Files (x86)/CMake/share/cmake-3.23/Modules/CheckCXXSourceCompiles.cmake
+E:/Code/XExcel/third_party/OpenXLSX/Examples/external/nowide/CMakeLists.txt
+E:/Code/XExcel/third_party/OpenXLSX/Examples/external/nowide/cmake/NowideAddWarnings.cmake

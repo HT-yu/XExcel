@@ -1,0 +1,10 @@
+# CMake generation dependency list for this directory.
+D:/Program Files (x86)/CMake/share/cmake-3.23/Modules/CMakeCInformation.cmake
+D:/Program Files (x86)/CMake/share/cmake-3.23/Modules/CMakeCommonLanguageInclude.cmake
+D:/Program Files (x86)/CMake/share/cmake-3.23/Modules/CMakeLanguageInformation.cmake
+D:/Program Files (x86)/CMake/share/cmake-3.23/Modules/Compiler/CMakeCommonCompilerMacros.cmake
+D:/Program Files (x86)/CMake/share/cmake-3.23/Modules/Compiler/MSVC-C.cmake
+D:/Program Files (x86)/CMake/share/cmake-3.23/Modules/Platform/Windows-MSVC-C.cmake
+D:/Program Files (x86)/CMake/share/cmake-3.23/Modules/Platform/Windows-MSVC.cmake
+E:/Code/XExcel/build/CMakeFiles/3.23.1/CMakeCCompiler.cmake
+E:/Code/XExcel/third_party/OpenXLSX/Tests/CMakeLists.txt
